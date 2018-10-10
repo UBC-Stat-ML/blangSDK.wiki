@@ -1,1 +1,1 @@
-Welcome to the blangSDK wiki!
+Welcome to the Blang wiki!

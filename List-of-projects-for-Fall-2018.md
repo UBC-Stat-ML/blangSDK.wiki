@@ -18,7 +18,7 @@ Don't be shy to create pull requests into the blangSDK repo. I will provide feed
 
 ## Phase 3: more advanced, long term projects
 
-- Get involved in the cancer genetic module currently under development
-- Create a phylogenetics module
-- Create a Bayesian non-parametric module
-- Create a spatial module
+- Get involved in the cancer genetic module currently under development, e.g. by adding pyclone to it
+- Create and lead the development of a phylogenetics module
+- Create and lead the development of a Bayesian non-parametric module
+- Create and lead the development of a spatial module

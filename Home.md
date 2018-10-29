@@ -1,1 +1,1 @@
-Welcome to the Blang wiki!
+See sidebar for FAQs.

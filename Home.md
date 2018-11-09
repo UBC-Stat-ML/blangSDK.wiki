@@ -1,6 +1,7 @@
 See sidebar for more FAQs.
 
 - How do I develop with the latest release of BlangSDK?
+
 Reference the [latest version of BlangSDK](https://www.stat.ubc.ca/~bouchard/maven/ca/ubc/stat/blangSDK/). ie. Modify the `build.gradle` to:
 ```
 dependencies {

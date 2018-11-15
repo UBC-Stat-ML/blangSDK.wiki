@@ -13,7 +13,7 @@ First, declare its parameters
   param  RealVar shape
   param  RealVar rate  
 ```
-then in the `laws{}` block, define its log probability density function using log factors:
+then in the `laws{}` block, define its log probability density function using log factors. The sum of logf() should make up your log probability density function:
 ```
 laws{
       logf(shape, rate, realization) {
@@ -38,6 +38,7 @@ laws{
 ```
 
 In the `generate(rand){}` block, make a call to the [Generator's](#Generators.java) random variable generating method.
+
 ```
   generate(rand) {
     rand.gamma(shape, rate)

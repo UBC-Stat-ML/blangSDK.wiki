@@ -2,7 +2,8 @@ There are three essential steps involved in implementing a non-standard distribu
 - [Defining its log factors: *`DistributionName`*`.bl`](#*DistributionName*.bl)
 - [Generating the random variable: `Generators.java`](#Generators.java)
 - [Automated testing: `Examples.xtend`](#Examples.xtend)
-- [(Optional) Submit as a standard distribution to Blang: `BuiltInDistributions.xtend`](#BuiltInDistributions.xtend)
+- [(Optional) Submit as a standard distribution to Blang: `BuiltInDistributions.xtend`]
+(#BuiltInDistributions.xtend)
 
 # *DistributionName*.bl
 Gamma distribution example: `./src/main/java/blang/distributions/Gamma.bl`
@@ -87,6 +88,8 @@ To enable [automated tests](https://www.stat.ubc.ca/~bouchard/blang/Testing_Blan
     realRealizationSquared
   )
 ```
+Now run TestSDKDistributions.xtend as a JUnit test!
+
 # BuiltInDistributions.xtend
 Gamma distribution example: `./src/main/java/blang/runtime/internals/doc/contents/BuiltInDistributions.xtend`
 For developers contributing to the BlangSDK, add the respective distribution name under the corresponding sections to include the distribution under the documentations section.

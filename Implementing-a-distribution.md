@@ -1,5 +1,5 @@
 There are three essential steps involved in implementing a non-standard distribution in Blang:
-- [Defining its log factors: *`DistributionName`*`.bl`](#*DistributionName*.bl)
+- [Defining its log factors: *`DistributionName`*`.bl`](#DistributionName.bl)
 - [Generating the random variable: `Generators.java`](#Generators.java)
 - [Automated testing: `Examples.xtend`](#Examples.xtend)
 - [(Optional) Submit as a standard distribution to Blang: `BuiltInDistributions.xtend`]

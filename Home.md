@@ -1,6 +1,6 @@
-See sidebar for more FAQs.
+**See sidebar for more FAQs.**
 
-- How do I develop with the latest release of BlangSDK?
+# How do I develop with the latest release of BlangSDK?
 
 Reference the [latest version of BlangSDK](https://www.stat.ubc.ca/~bouchard/maven/ca/ubc/stat/blangSDK/). ie. Modify the `build.gradle` to:
 ```
@@ -11,7 +11,7 @@ dependencies {
 }
 ```
 
-- How do I run BlangIDE without having two instances of Eclipse running? (For those who followed [these provisional instructions](https://github.com/UBC-Stat-ML/blangDoc/blob/master/using-eclipse-ide.md))
+# How do I run BlangIDE without having two instances of Eclipse running? (For those who followed [these provisional instructions](https://github.com/UBC-Stat-ML/blangDoc/blob/master/using-eclipse-ide.md))
 
 1. After completing step number 6, with BlangIDE running in the background, in your **parent Eclipse**, open the `Window -> View -> Debug`.
 

@@ -5,7 +5,7 @@ There are three essential steps involved in implementing a non-standard distribu
 - [(Optional) Submit as a standard distribution to Blang: `BuiltInDistributions.xtend`]
 (#BuiltInDistributions.xtend)
 
-# *DistributionName*.bl
+# DistributionName.bl
 Gamma distribution example: `./src/main/java/blang/distributions/Gamma.bl`
 
 First, declare its parameters

@@ -11,3 +11,27 @@ dependencies {
 }
 ```
 
+- How do I run BlangIDE without having two instances of Eclipse running? (For those who followed [these provisional instructions](https://github.com/UBC-Stat-ML/blangDoc/blob/master/using-eclipse-ide.md))
+
+1. After completing step number 6, with BlangIDE running in the background, in your **parent Eclipse**, open the `Window -> View -> Debug`.
+
+![](https://i.imgur.com/4qOe6za.png)
+
+
+2. Right click the first item starting with `/usr/lib/jvm/java...`, and click `properties`.
+![](https://i.imgur.com/7qZADbU.png)
+
+
+3. You may launch BlangIDE directly using the command line script shown here.
+
+4. OPTIONAL: Creating a launcher:
+```
+touch BlangIDE-Launcher
+chmod +x BlangIDE-Launcher
+```
+Then edit the file to begin with
+```
+#!/bin/bash
+```
+followed by the command line script you have copied from step 3.
+

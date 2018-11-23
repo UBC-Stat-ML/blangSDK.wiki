@@ -19,12 +19,14 @@ dependencies {
 
 
 2. Right click the first item starting with `/usr/lib/jvm/java...`, and click `properties`.
+
 ![](https://i.imgur.com/7qZADbU.png)
 
 
 3. You may launch BlangIDE directly using the command line script shown here.
 
-4. OPTIONAL: Creating a launcher:
+4. Optionally, you may create a launcher. In your terminal:
+
 ```
 touch BlangIDE-Launcher
 chmod +x BlangIDE-Launcher

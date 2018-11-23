@@ -35,5 +35,4 @@ Then edit the file to begin with
 ```
 #!/bin/bash
 ```
-followed by the command line script you have copied from step 3, and there you have it :)!
-
+followed by the command line script you have copied from step 3. Double click `BlangIDE-Launcher` and there you have it :)!

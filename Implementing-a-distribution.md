@@ -4,7 +4,6 @@ There are three essential steps involved in implementing a non-standard distribu
 - [Automated testing: `Examples.xtend`](#Examples.xtend)
 - [(Optional) Submit as a standard distribution to Blang: `BuiltInDistributions.xtend`]
 (#BuiltInDistributions.xtend)
-
 # DistributionName.bl
 Gamma distribution example: `./src/main/java/blang/distributions/Gamma.bl`
 
@@ -14,7 +13,7 @@ First, declare its parameters
   param  RealVar shape
   param  RealVar rate  
 ```
-then in the `laws{}` block, define its log probability density function using log factors. The sum of logf() should make up your log probability density function:
+then in the `laws{}` block, define its log probability density function using log factors. The sum of logf() should make up your log probability density function. When possible, -for computational reasons- split up the log factors into separate blocks with as few variables as needed per block.
 ```
 laws{
       logf(shape, rate, realization) {

@@ -2,7 +2,7 @@
 
 I recommend to do at least a bit of those before moving to phase 2.
 
-- Tutorials around specific models or concepts such as plates, etc
+- Tutorials around specific models or concepts such as ~~plates~~, etc
 - Integrating implemented models into the [Benchmark bonanza repo](https://github.com/UBC-Stat-ML/multiBenchmark)
 - Documenting common errors and how to fix them (FAQ in wiki)
 

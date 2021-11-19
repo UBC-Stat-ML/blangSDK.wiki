@@ -13,5 +13,5 @@ Running `DefaultPostProcessor.xtend` from a Blang model, e.g., `Doomsday.bl` wil
 2. Click "Edit -> Set Encoding", change to something that's not UTF-8.
 3. Run `Doomsday.bl` with arguments `--postProcessor DefaultPostProcessor`
 
-Solution:
+**Solution:**
 set `DefaultPostProcessor.xtend`'s encoding to UTF-8.
